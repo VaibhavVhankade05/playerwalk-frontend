@@ -1,0 +1,858 @@
+/* Sidebar Container */
+.sidebar-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  width: 350px;
+  margin: 0;
+  padding-top: 20px;
+}
+
+/* Daily Challenges Card */
+.daily-card {
+  width: 100%;
+  background: #0c0c0c;
+  padding: 18px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 128, 50, 0.4);
+  color: white;
+  font-family: 'Inter', sans-serif;
+  box-shadow: 0 0 10px rgba(255, 128, 50, 0.3);
+  margin: 0;
+  box-sizing: border-box;
+  /* transition: transform 0.3s ease, box-shadow 0.3s ease; */
+}
+
+.daily-card:hover {
+  /* transform: translateY(-2px); */
+  box-shadow: 0 4px 15px rgba(255, 128, 50, 0.4);
+}
+
+/* Header Styles */
+.daily-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.daily-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.header-icon {
+  color: #ff7b32;
+  font-size: 18px;
+}
+
+.reset-box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  line-height: 14px;
+}
+
+.reset-time {
+  font-size: 12px;
+  color: #ff7b32;
+  font-weight: bold;
+}
+
+.reset-label {
+  font-size: 10px;
+  opacity: 0.55;
+  font-weight: 600;
+}
+
+.completed {
+  font-size: 13px;
+  opacity: 0.7;
+  margin-bottom: 12px;
+}
+
+/* Progress Bars */
+.total-progress {
+  margin-bottom: 16px;
+}
+
+.progress-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+  font-size: 12px;
+}
+
+.xp-num {
+  color: #ff7b32;
+  font-weight: 600;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 6px;
+  background: #222;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #ff7b32;
+  width: 0%;
+  /* transition: width 0.8s ease; */
+}
+
+/* Task Cards */
+.task-card {
+  background: #111;
+  padding: 12px;
+  margin-bottom: 14px;
+  border-radius: 8px;
+  border: 1px solid #252525;
+  cursor: pointer;
+  /* transition: all 0.3s ease; */
+  position: relative;
+  overflow: hidden;
+}
+
+.task-card:hover {
+  border-color: #ff7b32;
+  /* transform: translateX(4px); */
+}
+
+.task-card:focus {
+  outline: 2px solid #ff7b32;
+  outline-offset: 2px;
+}
+
+.task-card.completed {
+  border-color: #00ff88;
+  background: linear-gradient(135deg, #111 0%, #1a2a1a 100%);
+}
+
+.task-card.completed::after {
+  content: '✓';
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: #00ff88;
+  color: #000;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.task-left {
+  display: flex;
+  gap: 12px;
+}
+
+/* ICON BOX */
+.task-icon {
+  width: 35px;
+  height: 35px;
+  background: rgb(60, 60, 60);
+  color: white;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  flex-shrink: 0;
+  transition: 0.25s ease;
+}
+
+.task-card:hover .task-icon {
+  background: #ff7b32;
+}
+
+/* CONTENT */
+.task-content {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Title + tag row */
+.task-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* TITLE */
+.task-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+}
+
+/* TAG */
+.tag {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-size: 10px;
+  color: #ff7b32;
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+/* DESCRIPTION */
+.task-desc {
+  font-size: 12px;
+  opacity: 0.8;
+  margin-top: 4px;
+  word-break: break-word;
+}
+
+
+.progress-small {
+  width: 100%;
+  height: 5px;
+  background: #333;
+  margin: 8px 0;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.progress-small-fill {
+  height: 100%;
+  background: #ff7b32;
+  width: 0%;
+  /* transition: width 0.8s ease; */
+}
+
+.task-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.task-rewards {
+  display: flex;
+  gap: 10px;
+}
+
+.reward {
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.xp { color: #ff9f46; }
+.coins { color: #ffd36d; }
+
+.task-progress {
+  font-size: 12px;
+  opacity: 0.7;
+  font-weight: 600;
+}
+
+/* Prediction League Card */
+.predict-card {
+  width: 100%;
+  background: #080808;
+  border-radius: 18px;
+  padding: 18px;
+  border: 1px solid #3c1f61;
+  box-shadow: 0 0 12px rgba(120, 80, 200, 0.35);
+  color: white;
+  font-family: "Inter", sans-serif;
+  margin: 0;
+  box-sizing: border-box;
+  /* transition: transform 0.3s ease, box-shadow 0.3s ease; */
+}
+
+.predict-card:hover {
+  /* transform: translateY(-2px); */
+  box-shadow: 0 4px 20px rgba(120, 80, 200, 0.5);
+}
+
+.predict-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.predict-card .header-icon {
+  color: #b360ff;
+  font-size: 16px;
+}
+
+.subtitle {
+  font-size: 11px;
+  opacity: 0.6;
+  margin-top: 2px;
+}
+
+.week-btn {
+  background: #1a1a1a;
+  border: 1px solid #333;
+  padding: 5px 10px;
+  border-radius: 6px;
+  color: #d6b3ff;
+  cursor: pointer;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+  /* transition: all 0.3s ease; */
+}
+
+.week-btn:hover {
+  background: #222;
+  /* transform: scale(1.05); */
+}
+
+.week-btn:focus {
+  outline: 2px solid #b360ff;
+  outline-offset: 2px;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  background: #0f0f0f;
+  padding: 4px;
+  margin-top: 12px;
+  border-radius: 8px;
+  gap: 2px;
+}
+
+.tab {
+  flex: 1;
+  padding: 6px 4px;
+  border: none;
+  background: transparent;
+  color: #aaa;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  /* transition: all 0.3s ease; */
+}
+
+.tab.active {
+  background: #1e1e1e;
+  color: white;
+  box-shadow: 0 2px 8px rgba(179, 96, 255, 0.3);
+}
+
+.tab:hover:not(.active) {
+  background: #151515;
+  /* transform: translateY(-1px); */
+}
+
+.tab:focus {
+  outline: 2px solid #b360ff;
+  outline-offset: 2px;
+}
+
+/* Stats */
+.stats {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0;
+  gap: 8px;
+}
+
+.stat-box {
+  background: #101010;
+  padding: 10px 8px;
+  flex: 1;
+  border-radius: 8px;
+  border: 1px solid #222;
+  text-align: center;
+  /* transition: all 0.3s ease; */
+}
+
+.stat-box:hover {
+  border-color: #b360ff;
+  /* transform: translateY(-2px); */
+}
+
+.stat-label {
+  font-size: 10px;
+  opacity: 0.8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+}
+
+.stat-value {
+  color: #e2d3ff;
+  font-size: 16px;
+  margin-top: 3px;
+  font-weight: 600;
+}
+
+/* Match Card */
+.match-card {
+  background: #111;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #242424;
+  margin-bottom: 12px;
+  /* transition: all 0.3s ease; */
+}
+
+.match-card:hover {
+  border-color: #3c1f61;
+  /* transform: translateY(-2px); */
+}
+
+.match-time {
+  font-size: 11px;
+  opacity: 0.7;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.who {
+  text-align: center;
+  font-size: 13px;
+  margin: 6px 0;
+  font-weight: 500;
+}
+
+.team-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  gap: 6px;
+}
+
+.team-btn {
+  flex: 1;
+  padding: 8px 6px;
+  border-radius: 6px;
+  border: none;
+  background: #4a1f7a;
+  color: white;
+  font-size: 12px;
+  cursor: pointer;
+  /* transition: all 0.3s ease; */
+  min-height: 36px;
+}
+
+.team-btn:hover {
+  background: #5a2a8a;
+  /* transform: translateY(-1px); */
+}
+
+.team-btn.selected {
+  background: linear-gradient(135deg, #7a3cff, #b360ff);
+  box-shadow: 0 2px 8px rgba(122, 60, 255, 0.4);
+  /* transform: scale(1.02); */
+}
+
+.team-btn:focus {
+  outline: 2px solid #b360ff;
+  outline-offset: 2px;
+}
+
+.points-note {
+  text-align: center;
+  font-size: 10px;
+  opacity: 0.6;
+  margin-top: 6px;
+}
+
+/* Tab Content Placeholders */
+.tab-content {
+  min-height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.leaderboard-placeholder,
+.rewards-placeholder {
+  text-align: center;
+  opacity: 0.6;
+}
+
+.leaderboard-placeholder i,
+.rewards-placeholder i {
+  font-size: 48px;
+  margin-bottom: 12px;
+  color: #b360ff;
+}
+
+/* Bottom Button */
+.challenge-btn {
+  width: 100%;
+  padding: 10px;
+  background: linear-gradient(to right, #7a3cff, #ff3ca6);
+  border: none;
+  border-radius: 8px;
+  margin-top: 8px;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  /* transition: all 0.3s ease; */
+  font-weight: 600;
+}
+
+.challenge-btn:hover {
+  /* transform: translateY(-2px); */
+  box-shadow: 0 4px 12px rgba(122, 60, 255, 0.4);
+}
+
+.challenge-btn:focus {
+  outline: 2px solid #ff3ca6;
+  outline-offset: 2px;
+}
+
+/* Loading States */
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 200px;
+}
+
+.loading-placeholder {
+  color: #666;
+  font-size: 14px;
+}
+
+/* Animation for loading states */
+@keyframes pulse {
+  0% { opacity: 0.6; }
+  50% { opacity: 1; }
+  100% { opacity: 0.6; }
+}
+
+.loading {
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+/* Add these to your existing sidebar.css */
+
+/* Error banner */
+.error-banner {
+  background: linear-gradient(135deg, #ff6b6b, #ff8e53);
+  color: white;
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  animation: slideIn 0.3s ease-out;
+}
+
+.error-banner i {
+  font-size: 16px;
+}
+
+.error-retry {
+  margin-left: auto;
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 11px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.error-retry:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Reset button in header */
+.reset-button {
+  background: transparent;
+  border: 1px solid rgba(255, 128, 50, 0.3);
+  color: #ff7b32;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 4px;
+  transition: all 0.2s;
+}
+
+.reset-button:hover {
+  background: rgba(255, 128, 50, 0.1);
+  transform: rotate(15deg);
+}
+
+/* Clickable state for challenge cards */
+.task-card.clickable:hover {
+  cursor: pointer;
+  border-color: #ff7b32;
+  transform: translateX(4px);
+}
+
+.task-card.clickable:active {
+  transform: translateX(4px) scale(0.98);
+}
+
+/* Disabled state for completed challenges */
+.task-card.completed {
+  cursor: default;
+  border-color: #00ff88;
+  background: linear-gradient(135deg, #111 0%, #1a2a1a 100%);
+}
+
+.task-card.completed:hover {
+  transform: none;
+}
+
+/* Loading animation for progress bars */
+.progress-fill.total {
+  transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.progress-small-fill {
+  transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Success animation when challenge is completed */
+@keyframes successPulse {
+  0% { box-shadow: 0 0 0 0 rgba(0, 255, 136, 0.4); }
+  70% { box-shadow: 0 0 0 10px rgba(0, 255, 136, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(0, 255, 136, 0); }
+}
+
+.task-card.completed::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  border-radius: 8px;
+  animation: successPulse 1s;
+  pointer-events: none;
+}
+
+/* Update the reset-box to accommodate the button */
+.reset-box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  line-height: 14px;
+  gap: 4px;
+}
+
+/* Make sure the existing responsive styles work with new elements */
+@media (max-width: 768px) {
+  .error-banner {
+    flex-direction: column;
+    text-align: center;
+    gap: 8px;
+  }
+  
+  .error-retry {
+    margin-left: 0;
+    align-self: stretch;
+  }
+}
+
+@media (max-width: 480px) {
+  .reset-box {
+    align-items: flex-start;
+  }
+  
+  .reset-button {
+    align-self: flex-end;
+  }
+}
+
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .daily-card {
+    border-color: #ff4500;
+  }
+  
+  .predict-card {
+    border-color: #8a2be2;
+  }
+  
+  .task-card.completed {
+    border-color: #00ff00;
+  }
+}
+
+/* RESPONSIVE DESIGN */
+/* ... (keep all your existing responsive styles, they are excellent) */
+
+/* Tablets and smaller desktops */
+@media (max-width: 1024px) {
+  .sidebar-container {
+    max-width: 300px;
+  }
+  
+  .daily-card,
+  .predict-card {
+    padding: 16px;
+  }
+}
+
+/* Mobile devices */
+@media (max-width: 768px) {
+  .sidebar-container {
+    max-width: 100%;
+    padding: 0 10px;
+  }
+  
+  .daily-card,
+  .predict-card {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+  }
+  
+  .task-left {
+    gap: 10px;
+  }
+  
+  .task-icon {
+    width: 32px;
+    height: 32px;
+    font-size: 14px;
+  }
+  
+  .predict-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  
+  .week-btn {
+    align-self: flex-end;
+  }
+}
+
+/* Small mobile devices */
+@media (max-width: 480px) {
+  .sidebar-container {
+    gap: 15px;
+  }
+  
+  .daily-card,
+  .predict-card {
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 12px;
+  }
+  
+  .task-card {
+    padding: 10px;
+    margin-bottom: 12px;
+  }
+  
+  .task-left {
+    gap: 8px;
+  }
+  
+  .task-icon {
+    width: 30px;
+    height: 30px;
+    font-size: 13px;
+  }
+  
+  .task-title {
+    font-size: 12px;
+  }
+  
+  .team-buttons {
+    flex-direction: column;
+    gap: 6px;
+  }
+  
+  .team-btn {
+    padding: 10px;
+  }
+  
+  .stats {
+    flex-direction: column;
+    gap: 6px;
+  }
+  
+  .stat-box {
+    width: 100%;
+  }
+}
+
+/* Very small mobile devices */
+@media (max-width: 360px) {
+  .daily-header,
+  .predict-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  
+  .reset-box {
+    align-items: flex-start;
+  }
+  
+  .task-title {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+  
+  .tabs {
+    flex-direction: column;
+    gap: 3px;
+  }
+  
+  .tab {
+    padding: 8px;
+  }
+  
+  .challenge-btn {
+    padding: 12px;
+    font-size: 13px;
+  }
+}

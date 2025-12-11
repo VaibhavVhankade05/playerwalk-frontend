@@ -1,0 +1,78 @@
+/* Footer slide animation */
+.footer-visible,
+.footer-hidden {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  transition: transform 0.35s ease, opacity 0.25s ease;
+  z-index: 999;
+}
+
+.footer-visible {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.footer-hidden {
+  transform: translateY(100%);
+  opacity: 0;
+}
+
+/* Bottom Tabs container */
+.bottom-tabs {
+  background-color: #000;
+  border-top: 1px solid #222;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 12px 0;
+}
+
+/* Tab */
+.tab {
+  text-align: center;
+  cursor: pointer;
+  font-size: 13px;
+  color: #bfbfbf;
+  opacity: 0.55;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  transition: all 0.25s ease;
+}
+
+.tab i {
+  font-size: 22px;
+}
+
+/* Active Tab */
+.tab.active {
+  color: #fc6f36;
+  opacity: 1;
+  transform: translateY(-4px);
+}
+
+/* Hover effect */
+.tab:hover {
+  color: #fff;
+  opacity: 1;
+  transform: translateY(-4px);
+}
+
+.footer-link {
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+
+/* Responsive */
+@media (max-width: 600px) {
+  .tab i { font-size: 18px; }
+  .tab { font-size: 11px; }
+}

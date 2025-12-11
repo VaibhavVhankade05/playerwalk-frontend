@@ -1,0 +1,566 @@
+/* ================= AVATAR SECTION ================= */
+
+.avatar-col {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.avatar-circle-large {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  background: #222;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 40px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.profile-avatar {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #fc6f36;
+}
+
+.avatar-edit-btn {
+  position: absolute;
+  background: #0e0e0e;
+  border: 1px solid #444;
+  padding: 6px 8px;
+  border-radius: 50%;
+  color: #fff;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.avatar-edit-btn.top-right {
+  top: -4px;
+  right: 4px;
+}
+
+.avatar-edit-btn.center-bottom {
+  bottom: 0px;
+  left: 50%;
+  margin-left: -15px;
+}
+
+/* ================= PROFILE INFO ================= */
+
+.profile-fullname {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.profile-info-row {
+  display: flex;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.info-item {
+ display: inline-block;
+
+}
+
+.info-item i{
+ color: #fc6f36;
+ 
+}
+
+/* BADGES */
+.profile-badges-row {
+  display: flex;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.pill {
+  padding: 4px 12px;
+  border-radius: 18px;
+  font-size: 12px;
+  display: flex;
+  gap: 6px;
+}
+
+.pill-blue {
+  background: rgba(80, 160, 255, 0.15);
+  color: #6eb3ff;
+}
+.pill-red {
+  background: rgba(255, 100, 100, 0.15);
+  color: #ff7d7d;
+}
+.pill-gold {
+  background: rgba(255, 200, 90, 0.15);
+  color: #ffce78;
+}
+
+/* RIGHT COL */
+.right-col {
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  position: relative;
+  min-height: 130px;
+}
+
+.btn-orange{
+  
+  background: #fc6f36;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-weight: 600;
+  border: none;
+ 
+}
+
+.btn-orange:hover {
+
+  background: #d65b2b;
+}
+
+.edit-btn-fixed {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  background: #fc6f36;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+}
+.edit-btn-fixed:hover {
+
+  background: #d65b2b;
+}
+
+/* ======================= TABS ======================= */
+
+.profile-tabs {
+  margin-top: 18px;
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.tab {
+  padding: 10px 16px;
+  cursor: pointer;
+  color: #ccc;
+  font-weight: 500;
+}
+
+.tab.active {
+  color: #fc6f36;
+  border-bottom: 2px solid #fc6f36;
+}
+
+/* CONTENT */
+.content-card {
+  background: #111;
+  border: 1px solid #222;
+  padding: 20px;
+  border-radius: 12px;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.content-icon {
+  font-size: 32px;
+  color: #fc6f36;
+  margin-bottom: 10px;
+}
+
+.content-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.content-sub {
+  color: #999;
+  font-size: 14px;
+}
+
+/* ======================= MODAL ======================= */
+
+.pw-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.65);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 99999;
+}
+
+.pw-modal {
+  width: 760px;
+  max-width: 95%;
+  max-height: 90vh;
+  background: #151515;
+  border: 1px solid #333;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* HEADER */
+.pw-modal-header {
+  padding: 18px;
+  border-bottom: 1px solid #222;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #111;
+}
+
+.modal-step {
+  color: #ff8d53;
+  font-weight: 600;
+}
+
+.modal-close {
+  background: none;
+  border: none;
+  color: #ddd;
+  font-size: 22px;
+  cursor: pointer;
+  padding: 0;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* SCROLL BODY */
+.pw-modal-body {
+  padding: 24px;
+  overflow-y: auto;
+  max-height: calc(90vh - 130px);
+  flex: 1;
+}
+
+.pw-modal-body::-webkit-scrollbar {
+  width: 6px;
+}
+
+.pw-modal-body::-webkit-scrollbar-thumb {
+  background: #444;
+  border-radius: 10px;
+}
+
+/* WELCOME SECTION */
+.welcome {
+  /* text-align: center; */
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.welcome h3 {
+  margin: 15px 0 5px 0;
+  color: #fff;
+}
+
+.small-muted {
+  color: #999;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+/* ROLE CARDS */
+.roles-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.role-card {
+  background: #0e0e0e;
+  padding: 20px;
+  border: 1px solid #222;
+  border-radius: 12px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.role-icon {
+  width: 50px;
+  height: 50px;
+  background: #1d1d1d;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fc6f36;
+  margin: 0 auto;
+}
+
+.role-title {
+  margin-top: 12px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.role-desc {
+  color: #aaa;
+  margin-top: 6px;
+  font-size: 13px;
+}
+
+/* STEP 2 FORM */
+.step-2 h3 {
+  color: #fff;
+  margin-bottom: 5px;
+}
+
+.form-card {
+  background: #0e0e0e;
+  border: 1px solid #222;
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.form-card label {
+  display: block;
+  font-size: 14px;
+  color: #ddd;
+  margin-top: 15px;
+  margin-bottom: 8px;
+}
+
+.form-card input,
+.form-card textarea {
+  width: 100%;
+  background: #0b0b0b;
+  border: 1px solid #333;
+  padding: 10px 12px;
+  border-radius: 8px;
+  color: white;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.form-card textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+/* CUSTOM SELECT */
+.select-box {
+  background: #0d0d0d;
+  border: 1px solid #333;
+  padding: 10px;
+  border-radius: 8px;
+  color: #aaa;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+.select-list {
+  margin-top: 4px;
+  background: #0b0b0b;
+  border: 1px solid #333;
+  border-radius: 8px;
+  overflow: hidden;
+  position: relative;
+  z-index: 10;
+}
+
+.select-item {
+  padding: 10px;
+  color: #ddd;
+  cursor: pointer;
+}
+
+.select-item:hover {
+  background: #222;
+  color: #fc6f36;
+}
+
+/* STEP 3 SUCCESS */
+.step-3 {
+  padding: 40px 20px;
+}
+
+.step-3 h3 {
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+/* FOOTER STICKY */
+.pw-modal-footer {
+  padding: 14px 22px;
+  border-top: 1px solid #222;
+  background: #111;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+/* BUTTONS */
+.btn {
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  border: none;
+}
+
+.btn-ghost {
+  background: none;
+  color: #eee;
+  border: 1px solid #444;
+}
+
+.btn-ghost:hover {
+  background: none;
+  color: #fc6f36;
+  border: 1px solid #444;
+}
+
+.btn-primary {
+  background: #fc6f36;
+  color: white;
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+/* Tablet */
+@media (max-width: 768px) {
+  .profile-wrapper {
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+  
+  .profile-fullname {
+    font-size: 22px;
+  }
+  
+  .profile-info-row {
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .right-col {
+    justify-content: center;
+    align-items: center;
+    min-height: auto;
+    margin-top: 20px;
+  }
+  
+  .edit-btn-fixed {
+    position: relative;
+    bottom: auto;
+    right: auto;
+  }
+  
+  .roles-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .pw-modal {
+    width: 95%;
+    max-height: 85vh;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .profile-top-card .row {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .avatar-col {
+    margin-bottom: 20px;
+  }
+  
+  .profile-tabs {
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    padding-bottom: 10px;
+  }
+  
+  .roles-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .role-card {
+    padding: 15px;
+  }
+  
+  .pw-modal-body {
+    padding: 15px;
+  }
+  
+  .form-card {
+    padding: 15px;
+  }
+  
+  .pw-modal-footer {
+    padding: 12px 15px;
+    flex-direction: column;
+  }
+  
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* Small mobile */
+@media (max-width: 400px) {
+  .profile-fullname {
+    font-size: 20px;
+  }
+  
+  .avatar-circle-large {
+    width: 100px;
+    height: 100px;
+    font-size: 30px;
+  }
+  
+  .profile-avatar {
+    width: 100px;
+    height: 100px;
+  }
+  
+  .pill {
+    font-size: 11px;
+    padding: 3px 10px;
+  }
+  
+  .tab {
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+  
+  .welcome img {
+    width: 180px;
+  }
+  
+  .modal-step {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,53 @@
+/* Navbar Styles */
+.navbar {
+  width: 100%;
+  padding: 12px 20px;
+  background: #0c0c0c;
+  border-bottom: 1px solid #222;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: clamp(1.125rem, 2vw, 1.5rem);
+  font-weight: 700;
+  color: white;
+  text-decoration: none;
+}
+
+.live-tag {
+  border: 2px solid #fc6f36;
+  border-radius: 8px;
+  color: #fc6f36;
+  font-weight: bold;
+  font-size: 0.875rem;
+}
+
+.orange-btn {
+  color: #fc6f36;
+  cursor: pointer;
+  white-space: nowrap;
+  background: rgba(252, 111, 54, 0.1);
+  border: 1px solid rgba(252, 111, 54, 0.3);
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+  font-size: 0.8rem;
+}
+
+.orange-btn:hover,
+.orange-btn:focus {
+  background: rgba(252, 111, 54, 0.2);
+  border-color: #fc6f36;
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(252, 111, 54, 0.3);
+  outline: none;
+}
